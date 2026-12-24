@@ -54,8 +54,15 @@ Skills 一覧は [CLAUDE.md の Skills 体系](CLAUDE.md#skills-体系) を参�
     - `Save` をクリック
 
 4. **初回デプロイ**
-    - main ブランチにプッシュすると GitHub Actions が自動実行
+    - main または develop ブランチにプッシュすると GitHub Actions が自動実行
     - Actions タブでデプロイ状況を確認
+
+ブランチごとの公開先は次のとおりです。
+
+| ブランチ | 公開先 |
+| :------- | :----- |
+| main     | <https://k2works.github.io/getting-started-small-business-back-office/> |
+| develop  | <https://k2works.github.io/getting-started-small-business-back-office/develop/> |
 
 **[⬆ back to top](#構成)**
 
